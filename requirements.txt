@@ -1,0 +1,27 @@
+# Core ML Model Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow-cpu==2.12.0
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# Flask Framework (for API endpoint)
+Flask==2.2.2
+Flask-CORS==3.0.10
+
+# Database (for classification/solution reference data)
+Flask-SQLAlchemy==3.0.3
+Flask-Migrate==3.1.0
+
+# Database driver (SQLite - default, or PostgreSQL for production)
+# Uncomment the one you need:
+# psycopg2-binary==2.9.3  # For PostgreSQL
+
+# Utilities
+python-dotenv==0.21.1
+greenlet==2.0.2
+requests>=2.28.0  # For optional Azure function calls
+
+# Note: Install PyTorch CPU version manually if needed:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
